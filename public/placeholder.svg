@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Video placeholder">
+  <rect width="640" height="360" fill="#101828"/>
+  <rect x="260" y="126" width="120" height="88" rx="8" fill="#2563eb"/>
+  <path d="M306 150l58 20-58 40z" fill="#fff"/>
+  <text x="320" y="252" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="22">Screen Recording</text>
+</svg>
+
